@@ -152,7 +152,7 @@ const defaultSchemes = [
         description: { en: "Free hospital treatment coverage for eligible families and senior citizens aged 70+.", kn: "ಅರ್ಹ ಕುಟುಂಬಗಳು ಮತ್ತು 70 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಉಚಿತ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ.", hi: "पात्र परिवारों और 70+ वरिष्ठ नागरिकों के लिए मुफ्त अस्पताल उपचार।" },
         eligibility: { en: "Eligible low-income families & all seniors aged 70+.", kn: "ಅರ್ಹ ಕುಟುಂಬಗಳು ಮತ್ತು 70 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಎಲ್ಲಾ ಹಿರಿಯರು.", hi: "पात्र परिवार और 70+ आयु के सभी वरिष्ठ नागरिक।" },
         benefits: { en: "Cashless health cover up to ₹5 lakh per year.", kn: "ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ನಗದು ರಹಿತ ಆರೋಗ್ಯ ವಿಮೆ.", hi: "प्रति वर्ष ₹5 लाख तक का कैशलेस स्वास्थ्य कवर।" },
-        link: "https://pmjay.gov.in/"
+        link: "https://beneficiary.nha.gov.in/"
     },
     {
         id: 2,
@@ -179,7 +179,7 @@ const defaultSchemes = [
         description: { en: "Monthly financial assistance for women heads of households in Karnataka.", kn: "ಕರ್ನಾಟಕದ ಕುಟುಂಬದ ಯಜಮಾನಿ ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ ಆರ್ಥಿಕ ನೆರವು.", hi: "कर्नाटक में परिवार की महिला मुखिया को मासिक वित्तीय सहायता।" },
         eligibility: { en: "Women listed as head of family on ration cards.", kn: "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿ ಕುಟುಂಬದ ಯಜಮಾನಿಯಾಗಿರುವ ಮಹಿಳೆಯರು.", hi: "राशन कार्ड में परिवार की मुखिया के रूप में सूचीबद्ध महिलाएं।" },
         benefits: { en: "₹2,000 per month transferred directly via DBT.", kn: "ಪ್ರತಿ ತಿಂಗಳು ₹2,000 ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ.", hi: "प्रति माह ₹2,000 सीधे बैंक खाते में।" },
-        link: "https://sevasindhugs.karnataka.gov.in/"
+        link: "https://www.myscheme.gov.in/schemes/gls"
     },
     {
         id: 5,
@@ -188,7 +188,7 @@ const defaultSchemes = [
         description: { en: "Monthly social security pension for senior citizens in Karnataka.", kn: "ಕರ್ನಾಟಕದ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಮಾಸಿಕ ಪಿಂಚಣಿ ಯೋಜನೆ.", hi: "कर्नाटक के वरिष्ठ नागरिकों के लिए मासिक पेंशन योजना।" },
         eligibility: { en: "Karnataka residents aged 65 years and above.", kn: "65 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಕರ್ನಾಟಕದ ನಿವಾಸಿಗಳು.", hi: "65 वर्ष और उससे अधिक आयु के कर्नाटक के निवासी।" },
         benefits: { en: "₹1,200 monthly pension + discounted bus pass.", kn: "ಮಾಸಿಕ ₹1,200 ಪಿಂಚಣಿ ಮತ್ತು ರಿಯಾಯಿತಿ ಬಸ್ ಪಾಸ್.", hi: "₹1,200 मासिक पेंशन + रियायती बस पास।" },
-        link: "https://nadakacheri.karnataka.gov.in/"
+        link: "https://www.india.gov.in/services/details/apply-for-sandhya-suraksha-yojana-karnataka"
     }
 ];
 
@@ -361,7 +361,7 @@ function renderSchemes(list) {
                     <button type="button" class="btn-listen-card" onclick="speakText(\`${speech.replace(/`/g, "")}\`)">
                         ${t.listenCard}
                     </button>
-                    ${s.link ? `<a href="${s.link}" target="_blank" rel="noopener" class="card-link">Official Site ↗</a>` : ""}
+                    ${s.link ? `<a href="${s.link}" target="_blank" rel="noopener noreferrer" class="card-link">Official Site ↗</a>` : ""}
                 </div>
             </div>
         `;
